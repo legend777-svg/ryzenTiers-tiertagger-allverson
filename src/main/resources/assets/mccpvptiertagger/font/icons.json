@@ -1,0 +1,15 @@
+{
+  "providers": [
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/axe.png",        "ascent": 9, "height": 12, "chars": ["\uE000"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/cart.png",       "ascent": 9, "height": 12, "chars": ["\uE001"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/crystal.png",    "ascent": 9, "height": 12, "chars": ["\uE002"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/diasmp.png",     "ascent": 9, "height": 12, "chars": ["\uE004"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/mace.png",       "ascent": 9, "height": 12, "chars": ["\uE005"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/nethop.png",     "ascent": 9, "height": 12, "chars": ["\uE006"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/pot.png",        "ascent": 9, "height": 12, "chars": ["\uE007"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/smp.png",        "ascent": 9, "height": 12, "chars": ["\uE008"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/spear-mace.png", "ascent": 9, "height": 12, "chars": ["\uE009"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/sword.png",      "ascent": 9, "height": 12, "chars": ["\uE00A"] },
+    { "type": "bitmap", "file": "mccpvptiertagger:gamemode/uhc.png",        "ascent": 9, "height": 12, "chars": ["\uE00B"] }
+  ]
+}

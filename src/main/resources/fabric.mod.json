@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mccpvptiertagger",
+  "version": "${version}",
+  "name": "RyzenTiers Tiertagger",
+  "description": "ryzen tiers tiertagger mod",
+  "authors": [
+    "ItzNotCHILL777 / @barshan777"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mccpvptl.tiertagger.MCCpvpTierTaggerClient"
+    ]
+  },
+  "mixins": [
+    "mccpvptiertagger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": ">=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

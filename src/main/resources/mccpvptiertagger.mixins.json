@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mccpvptl.tiertagger.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinPlayer",
+    "MixinPlayerTabOverlay"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
